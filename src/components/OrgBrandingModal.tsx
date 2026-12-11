@@ -23,35 +23,35 @@ interface OrgBrandingModalProps {
 
 export const PRESET_ORGANIZATIONS: OrganizationConfig[] = [
   {
-    id: 'org-thrust-chhatarpur',
-    name: 'Thrust Martial Arts Academy',
+    id: 'org-demo-riverside',
+    name: 'Demo Taekwondo Academy',
     shortCode: 'TMA',
     tagline: 'Premier Taekwondo & Martial Arts Training Center',
-    instagram: '@thrust_martial_arts_academy',
-    instagramUrl: 'https://www.instagram.com/thrust_martial_arts_academy',
-    address: 'Basement, GD Goenka La Petite, D-23, School Lane, Chhatarpur Enclave, New Delhi 110074',
-    phone: '+91 98711 05892',
-    email: 'contact@thrustmartialarts.com',
-    upiVpa: 'thrustmartialarts@axisbank',
+    instagram: '@demo_taekwondo_academy',
+    instagramUrl: 'https://www.instagram.com/demo_taekwondo_academy',
+    address: 'Basement, GD Goenka La Petite, D-23, School Lane, Riverside Enclave, New Delhi 110074',
+    phone: '+91 90000 00001',
+    email: 'contact@demo-dojang.example',
+    upiVpa: 'demo.dojang@upi',
     affiliation: 'Kukkiwon World Taekwondo Headquarters · Delhi Taekwondo Association',
     regNo: 'DL/SD/TKD/2020/88',
-    headmaster: 'Master Nikhil Tyagi',
+    headmaster: 'Master Shlok Tandon',
     headmasterRank: '5th Dan Black Belt',
   },
   {
-    id: 'org-thrust-saket',
-    name: 'Thrust Martial Arts - Saket Satellite',
+    id: 'org-demo-lakeview',
+    name: 'Demo Taekwondo - Lakeview Satellite',
     shortCode: 'TMA',
     tagline: 'High-Performance Sparring & Junior Cadet Training',
-    instagram: '@thrust_martial_arts_academy',
-    instagramUrl: 'https://www.instagram.com/thrust_martial_arts_academy',
-    address: 'Community Center Complex, Sector 3, Saket, New Delhi 110017',
-    phone: '+91 98711 05892',
-    email: 'saket@thrustmartialarts.com',
-    upiVpa: 'thrustmartialarts@axisbank',
+    instagram: '@demo_taekwondo_academy',
+    instagramUrl: 'https://www.instagram.com/demo_taekwondo_academy',
+    address: 'Community Center Complex, Sector 3, Lakeview, Sample City 000000',
+    phone: '+91 90000 00001',
+    email: 'lakeview@demo-dojang.example',
+    upiVpa: 'demo.dojang@upi',
     affiliation: 'Delhi Taekwondo Association · WT Certified',
     regNo: 'DL/SD/TKD/2022/104',
-    headmaster: 'Master Nikhil Tyagi',
+    headmaster: 'Master Shlok Tandon',
     headmasterRank: '5th Dan Black Belt',
   },
 ];
@@ -151,7 +151,7 @@ export const OrgBrandingModal: React.FC<OrgBrandingModalProps> = ({
                   type="text"
                   value={formData.name}
                   onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                  placeholder="e.g. Thrust Martial Arts Academy"
+                  placeholder="e.g. Demo Taekwondo Academy"
                   className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white text-xs font-medium focus:outline-none focus:border-rose-500"
                   required
                 />
@@ -198,7 +198,7 @@ export const OrgBrandingModal: React.FC<OrgBrandingModalProps> = ({
                   type="text"
                   value={formData.instagram}
                   onChange={(e) => setFormData({ ...formData, instagram: e.target.value })}
-                  placeholder="@thrust_martial_arts_academy"
+                  placeholder="@demo_taekwondo_academy"
                   className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white font-mono text-xs focus:outline-none focus:border-rose-500"
                 />
               </div>
@@ -212,7 +212,7 @@ export const OrgBrandingModal: React.FC<OrgBrandingModalProps> = ({
                   type="url"
                   value={formData.instagramUrl}
                   onChange={(e) => setFormData({ ...formData, instagramUrl: e.target.value })}
-                  placeholder="https://www.instagram.com/thrust_martial_arts_academy"
+                  placeholder="https://www.instagram.com/demo_taekwondo_academy"
                   className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white font-mono text-xs focus:outline-none focus:border-rose-500"
                 />
               </div>
@@ -228,7 +228,7 @@ export const OrgBrandingModal: React.FC<OrgBrandingModalProps> = ({
                 type="text"
                 value={formData.address}
                 onChange={(e) => setFormData({ ...formData, address: e.target.value })}
-                placeholder="Basement, GD Goenka La Petite, D-23, School Lane, Chhatarpur Enclave, New Delhi"
+                placeholder="Basement, GD Goenka La Petite, D-23, School Lane, Riverside Enclave, New Delhi"
                 className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white text-xs focus:outline-none focus:border-rose-500"
                 required
               />
@@ -245,7 +245,7 @@ export const OrgBrandingModal: React.FC<OrgBrandingModalProps> = ({
                   type="text"
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                  placeholder="+91 98711 05892"
+                  placeholder="+91 90000 00001"
                   className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white font-mono text-xs focus:outline-none focus:border-rose-500"
                 />
               </div>
@@ -259,7 +259,7 @@ export const OrgBrandingModal: React.FC<OrgBrandingModalProps> = ({
                   type="text"
                   value={formData.upiVpa}
                   onChange={(e) => setFormData({ ...formData, upiVpa: e.target.value })}
-                  placeholder="thrustmartialarts@axisbank"
+                  placeholder="demo.dojang@upi"
                   className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white font-mono text-xs focus:outline-none focus:border-rose-500"
                 />
               </div>
@@ -276,7 +276,7 @@ export const OrgBrandingModal: React.FC<OrgBrandingModalProps> = ({
                   type="text"
                   value={formData.headmaster}
                   onChange={(e) => setFormData({ ...formData, headmaster: e.target.value })}
-                  placeholder="Master Nikhil Tyagi"
+                  placeholder="Master Shlok Tandon"
                   className="w-full px-3 py-2 bg-slate-950 border border-slate-800 rounded-xl text-white text-xs focus:outline-none focus:border-rose-500"
                 />
               </div>

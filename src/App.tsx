@@ -59,7 +59,7 @@ export default function App() {
 
   // Persona & Navigation States
   const [activeRole, setActiveRole] = useState<ActiveRole>('admin');
-  const [userLabel, setUserLabel] = useState<string>('Master Nikhil Tyagi');
+  const [userLabel, setUserLabel] = useState<string>('Master Shlok Tandon');
   const [activeTab, setActiveTab] = useState<string>('dashboard');
 
   // Organization Branding State
@@ -81,16 +81,16 @@ export default function App() {
   const handleRoleChange = (role: ActiveRole) => {
     setActiveRole(role);
     if (role === 'admin') {
-      setUserLabel('Master Nikhil Tyagi');
+      setUserLabel('Master Shlok Tandon');
       setActiveTab('dashboard');
     } else if (role === 'coach') {
-      setUserLabel('Coach Vikram Singh');
+      setUserLabel('Coach Zubin Lal');
       setActiveTab('attendance');
     } else if (role === 'parent') {
-      setUserLabel('Sunita Sharma (Parent)');
+      setUserLabel('Eshana Bose (Parent)');
       setActiveTab('parent-portal');
     } else if (role === 'student') {
-      setUserLabel('Kabir Mehra (Student)');
+      setUserLabel('Samar Dhillon (Student)');
       setActiveTab('student-personal');
     }
   };
@@ -100,12 +100,12 @@ export default function App() {
     if (flowId === 'attendance') {
       // Flow A: Coach marks attendance in <30s
       setActiveRole('coach');
-      setUserLabel('Coach Vikram Singh');
+      setUserLabel('Coach Zubin Lal');
       setActiveTab('attendance');
     } else if (flowId === 'fees') {
       // Flow B: Owner chases overdue fees via WhatsApp
       setActiveRole('admin');
-      setUserLabel('Master Nikhil Tyagi');
+      setUserLabel('Master Shlok Tandon');
       setActiveTab('fees');
       const overdueInv = invoices.find((i) => i.status === 'Overdue') || invoices[0];
       if (overdueInv) {
@@ -114,12 +114,12 @@ export default function App() {
     } else if (flowId === 'pay') {
       // Flow C: Parent pays fee
       setActiveRole('parent');
-      setUserLabel('Sunita Sharma (Parent)');
+      setUserLabel('Eshana Bose (Parent)');
       setActiveTab('parent-portal');
     } else if (flowId === 'promote') {
       // Flow D: Owner promotes student after exam
       setActiveRole('admin');
-      setUserLabel('Master Nikhil Tyagi');
+      setUserLabel('Master Shlok Tandon');
       setActiveTab('belt-exam');
     }
   };
@@ -222,7 +222,7 @@ export default function App() {
       studentName,
       parentName: 'Guardian',
       phone,
-      batchName: 'Thrust Taekwondo Squad',
+      batchName: 'Demo Taekwondo Squad',
       plan: 'Monthly' as const,
       amount: 2500,
       dueDate: '10 Oct 2026',

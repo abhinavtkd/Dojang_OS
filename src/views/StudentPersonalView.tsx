@@ -140,7 +140,7 @@ export const StudentPersonalView: React.FC<StudentPersonalViewProps> = ({
               <p className="text-[11px] text-slate-400">05:30 PM - 07:00 PM · Olympic Tatami Ring 1</p>
             </div>
             <span className="px-2 py-1 rounded bg-blue-500/10 text-blue-400 font-mono text-[11px]">
-              Coach Vikram
+              Coach Zubin
             </span>
           </div>
 

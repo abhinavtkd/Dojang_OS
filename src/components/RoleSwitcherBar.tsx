@@ -42,7 +42,7 @@ export const RoleSwitcherBar: React.FC<RoleSwitcherBarProps> = ({
                   : 'text-slate-400 hover:text-slate-200'
               }`}
             >
-              Coach Vikram
+              Coach Zubin
             </button>
             <button
               onClick={() => onRoleChange('parent')}
@@ -52,7 +52,7 @@ export const RoleSwitcherBar: React.FC<RoleSwitcherBarProps> = ({
                   : 'text-slate-400 hover:text-slate-200'
               }`}
             >
-              Parent Sunita
+              Parent Eshana
             </button>
             <button
               onClick={() => onRoleChange('student')}
@@ -62,7 +62,7 @@ export const RoleSwitcherBar: React.FC<RoleSwitcherBarProps> = ({
                   : 'text-slate-400 hover:text-slate-200'
               }`}
             >
-              Student Kabir
+              Student Samar
             </button>
           </div>
         </div>

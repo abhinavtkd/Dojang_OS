@@ -126,7 +126,7 @@ export const StudentsDirectoryView: React.FC<StudentsDirectoryViewProps> = ({
           type="text"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
-          placeholder="Search by student name, parent phone, or belt rank (e.g. Aarav, Blue Belt, Sharma)..."
+          placeholder="Search by student name, parent phone, or belt rank (e.g. Arnav, Blue Belt, Bose)..."
           className="w-full pl-10 pr-4 py-2.5 bg-slate-900 border border-slate-800 rounded-xl text-xs text-white placeholder-slate-500 focus:outline-none focus:border-blue-500"
         />
         {searchQuery && (

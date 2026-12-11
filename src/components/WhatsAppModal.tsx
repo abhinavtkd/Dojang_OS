@@ -14,7 +14,7 @@ export const WhatsAppModal: React.FC<WhatsAppModalProps> = ({ invoice, onClose, 
 
   if (!invoice) return null;
 
-  const defaultMessage = `🥋 *Thrust Martial Arts Academy - Fee Reminder*\n\nNamaste ${invoice.parentName} ji,\n\nThis is a polite reminder regarding the monthly training fee for *${invoice.studentName}* (${invoice.batchName}).\n\n📌 *Amount Due:* ₹${invoice.amount.toLocaleString('en-IN')}\n📅 *Due Date:* ${invoice.dueDate} (${invoice.status === 'Overdue' ? 'Overdue' : 'Due Soon'})\n\n📲 *Pay via UPI:* \nUPI ID: \`thrustmartialarts@axisbank\`\nor scan the QR code at our Chhatarpur dojang reception.\n\nAfter payment, please share the screenshot here for immediate digital receipt generation.\n\nWarm regards,\n*Master Nikhil Tyagi (5th Dan)*\nThrust Martial Arts Academy, Chhatarpur, New Delhi\nInstagram: @thrust_martial_arts_academy\nPhone: +91 98711 05892`;
+  const defaultMessage = `🥋 *Demo Taekwondo Academy - Fee Reminder*\n\nNamaste ${invoice.parentName} ji,\n\nThis is a polite reminder regarding the monthly training fee for *${invoice.studentName}* (${invoice.batchName}).\n\n📌 *Amount Due:* ₹${invoice.amount.toLocaleString('en-IN')}\n📅 *Due Date:* ${invoice.dueDate} (${invoice.status === 'Overdue' ? 'Overdue' : 'Due Soon'})\n\n📲 *Pay via UPI:* \nUPI ID: \`demo.dojang@upi\`\nor scan the QR code at our Riverside dojang reception.\n\nAfter payment, please share the screenshot here for immediate digital receipt generation.\n\nWarm regards,\n*Master Shlok Tandon (5th Dan)*\nDemo Taekwondo Academy, Riverside, Sample City\nInstagram: @demo_taekwondo_academy\nPhone: +91 90000 00001`;
 
   const [message, setMessage] = useState(defaultMessage);
 

@@ -34,7 +34,7 @@ export const ParentPortalView: React.FC<ParentPortalViewProps> = ({
   onOpenReceipt,
   onPayFee,
 }) => {
-  // Sunita Sharma has Aarav (stu-01) and Ananya (stu-09)
+  // Eshana Bose has Arnav (stu-01) and Kiara (stu-09)
   const [selectedChildId, setSelectedChildId] = useState<string>('stu-01');
   const [paySuccessToast, setPaySuccessToast] = useState(false);
 
@@ -64,7 +64,7 @@ export const ParentPortalView: React.FC<ParentPortalViewProps> = ({
             <span className="text-[10px] font-mono text-emerald-400 font-bold uppercase tracking-wider block">
               Guardian Portal · Mobile View
             </span>
-            <h2 className="text-lg font-bold text-white mt-0.5">Welcome, Sunita Sharma</h2>
+            <h2 className="text-lg font-bold text-white mt-0.5">Welcome, Eshana Bose</h2>
             <p className="text-xs text-slate-400">Managing 2 enrolled martial artists</p>
           </div>
 
@@ -118,7 +118,7 @@ export const ParentPortalView: React.FC<ParentPortalViewProps> = ({
                 </span>
                 <h3 className="text-xl font-bold text-white mt-0.5">{activeChild.name}</h3>
                 <p className="text-xs text-slate-400 mt-0.5">
-                  Assigned Instructor: Coach Vikram Singh & Priya Sen
+                  Assigned Instructor: Coach Zubin Lal & Trisha Vaid
                 </p>
               </div>
 

@@ -102,9 +102,9 @@ export const TournamentsView: React.FC<TournamentsViewProps> = ({
       {/* Roster & Stats */}
       <div className="flex items-center justify-between">
         <div>
-          <h3 className="text-sm font-bold text-white">Thrust Championship Contingent</h3>
+          <h3 className="text-sm font-bold text-white">Championship Contingent</h3>
           <p className="text-xs text-slate-400">
-            {registrations.length} competitors representing Thrust Martial Arts Academy (@thrust_martial_arts_academy)
+            {registrations.length} competitors representing Demo Taekwondo Academy (@demo_taekwondo_academy)
           </p>
         </div>
 

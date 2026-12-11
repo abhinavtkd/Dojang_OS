@@ -25,9 +25,9 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
     koreanName: 'Tae Kwon Do',
   };
 
-  const academyName = orgConfig?.name || 'Thrust Martial Arts Academy';
-  const academySocial = orgConfig?.instagram || '@thrust_martial_arts_academy';
-  const headmasterName = orgConfig?.headmaster || 'Master Nikhil Tyagi';
+  const academyName = orgConfig?.name || 'Demo Taekwondo Academy';
+  const academySocial = orgConfig?.instagram || '@demo_taekwondo_academy';
+  const headmasterName = orgConfig?.headmaster || 'Master Shlok Tandon';
   const headmasterRank = orgConfig?.headmasterRank || '5th Dan Black Belt';
 
   const handlePrint = () => {

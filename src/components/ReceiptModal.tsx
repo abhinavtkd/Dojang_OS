@@ -15,12 +15,12 @@ export const ReceiptModal: React.FC<ReceiptModalProps> = ({ invoice, orgConfig, 
     window.print();
   };
 
-  const academyName = orgConfig?.name || 'THRUST MARTIAL ARTS ACADEMY';
+  const academyName = orgConfig?.name || 'DEMO TAEKWONDO ACADEMY';
   const academyCode = orgConfig?.shortCode || 'TMA';
-  const academyAddress = orgConfig?.address || 'Basement, GD Goenka La Petite, D-23, School Lane, Chhatarpur Enclave, New Delhi 110074';
+  const academyAddress = orgConfig?.address || 'Basement, GD Goenka La Petite, D-23, School Lane, Riverside Enclave, New Delhi 110074';
   const academyTagline = orgConfig?.tagline || 'Premier Taekwondo & Martial Arts Training Center';
-  const academySocial = orgConfig?.instagram || '@thrust_martial_arts_academy';
-  const headmasterName = orgConfig?.headmaster || 'Master Nikhil Tyagi';
+  const academySocial = orgConfig?.instagram || '@demo_taekwondo_academy';
+  const headmasterName = orgConfig?.headmaster || 'Master Shlok Tandon';
   const headmasterRank = orgConfig?.headmasterRank || '5th Dan Black Belt';
 
   return (

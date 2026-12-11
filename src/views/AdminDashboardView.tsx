@@ -70,14 +70,14 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
             <span className="text-xs font-semibold text-slate-400 uppercase tracking-wider">
-              Dojang Operations Console · Thrust HQ, Chhatarpur, New Delhi
+              Dojang Operations Console · Main Dojang, Riverside, Sample City
             </span>
           </div>
           <h2 className="text-2xl font-black text-white tracking-tight mt-1">
-            Master Nikhil Tyagi, 5th Dan
+            Master Shlok Tandon, 5th Dan
           </h2>
           <p className="text-xs text-slate-400 mt-0.5">
-            Thrust Martial Arts Academy · 4 Batches scheduled today · 38 students on mats
+            Demo Taekwondo Academy · 4 Batches scheduled today · 38 students on mats
           </p>
         </div>
 
@@ -317,10 +317,10 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({
             </div>
 
             <h3 className="text-base font-bold text-white tracking-tight">
-              Thrust Belt Promotion & Dan Grading
+              Belt Promotion & Dan Grading
             </h3>
             <p className="text-xs text-slate-400 mt-1 leading-relaxed">
-              Winter 2026 Examination conducted by Master Nikhil Tyagi (5th Dan Kukkiwon)
+              Winter 2026 Examination conducted by Master Shlok Tandon (5th Dan Kukkiwon)
             </p>
 
             <div className="mt-4 p-3 rounded-xl bg-slate-950/80 border border-slate-800 space-y-2 text-xs">

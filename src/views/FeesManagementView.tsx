@@ -349,7 +349,7 @@ export const FeesManagementView: React.FC<FeesManagementViewProps> = ({
                 Amount: ₹{upiSelectedInvoice.amount.toLocaleString('en-IN')}
               </p>
               <p className="text-[11px] font-mono text-emerald-400 mt-0.5">
-                VPA: thrustmartialarts@axisbank
+                VPA: demo.dojang@upi
               </p>
             </div>
 

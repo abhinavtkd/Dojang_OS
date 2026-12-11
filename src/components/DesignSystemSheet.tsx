@@ -32,8 +32,8 @@ export const DesignSystemSheet: React.FC<DesignSystemSheetProps> = ({ isOpen, on
               <Shield className="w-4 h-4" />
             </span>
             <div>
-              <h3 className="text-sm font-bold text-slate-100">Thrust Martial Arts Academy Design System Specification</h3>
-              <p className="text-xs text-slate-400">Tokens, Belt Rank Semantics, Touch Ergonomics & Components (@thrust_martial_arts_academy)</p>
+              <h3 className="text-sm font-bold text-slate-100">Demo Taekwondo Academy Design System Specification</h3>
+              <p className="text-xs text-slate-400">Tokens, Belt Rank Semantics, Touch Ergonomics & Components (@demo_taekwondo_academy)</p>
             </div>
           </div>
           <button

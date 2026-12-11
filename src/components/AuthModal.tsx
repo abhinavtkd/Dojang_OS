@@ -9,7 +9,7 @@ interface AuthModalProps {
 }
 
 export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSuccess }) => {
-  const [phoneNumber, setPhoneNumber] = useState('9810122450');
+  const [phoneNumber, setPhoneNumber] = useState('9000000002');
   const [otp, setOtp] = useState('');
   const [step, setStep] = useState<'phone' | 'otp'>('phone');
   const [selectedRole, setSelectedRole] = useState<ActiveRole>('admin');
@@ -51,12 +51,12 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
       setIsLoading(false);
       const label =
         selectedRole === 'admin'
-          ? 'Master Nikhil Tyagi (Founder)'
+          ? 'Master Shlok Tandon (Founder)'
           : selectedRole === 'coach'
-          ? 'Coach Vikram Singh'
+          ? 'Coach Zubin Lal'
           : selectedRole === 'parent'
-          ? 'Sunita Sharma (Parent of Aarav & Ananya)'
-          : 'Kabir Mehra (Student)';
+          ? 'Eshana Bose (Parent of Arnav & Kiara)'
+          : 'Samar Dhillon (Student)';
       onLoginSuccess(selectedRole, label);
       onClose();
     }, 400);
@@ -80,8 +80,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
               TMA
             </span>
             <div>
-              <h3 className="text-sm font-semibold text-slate-100">Thrust Dojang Member Login</h3>
-              <p className="text-xs text-slate-400">@thrust_martial_arts_academy</p>
+              <h3 className="text-sm font-semibold text-slate-100">Dojang Member Login</h3>
+              <p className="text-xs text-slate-400">@demo_taekwondo_academy</p>
             </div>
           </div>
           <button
@@ -102,7 +102,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
             <div className="grid grid-cols-2 gap-2 text-xs">
               <button
                 type="button"
-                onClick={() => selectDemoPersona('admin', '9810122450')}
+                onClick={() => selectDemoPersona('admin', '9000000002')}
                 className={`p-2 rounded-lg text-left border transition-all ${
                   selectedRole === 'admin'
                     ? 'border-rose-500 bg-rose-500/10 text-white font-medium'
@@ -115,40 +115,40 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose, onLoginSu
 
               <button
                 type="button"
-                onClick={() => selectDemoPersona('coach', '9871234567')}
+                onClick={() => selectDemoPersona('coach', '9000000003')}
                 className={`p-2 rounded-lg text-left border transition-all ${
                   selectedRole === 'coach'
                     ? 'border-blue-500 bg-blue-500/10 text-white font-medium'
                     : 'border-slate-800 bg-slate-950/60 text-slate-400 hover:text-slate-200'
                 }`}
               >
-                <span className="block font-semibold">Coach Vikram</span>
+                <span className="block font-semibold">Coach Zubin</span>
                 <span className="text-[11px] opacity-75">30s Mobile Attendance</span>
               </button>
 
               <button
                 type="button"
-                onClick={() => selectDemoPersona('parent', '9811244321')}
+                onClick={() => selectDemoPersona('parent', '9000000004')}
                 className={`p-2 rounded-lg text-left border transition-all ${
                   selectedRole === 'parent'
                     ? 'border-emerald-500 bg-emerald-500/10 text-white font-medium'
                     : 'border-slate-800 bg-slate-950/60 text-slate-400 hover:text-slate-200'
                 }`}
               >
-                <span className="block font-semibold">Parent Sunita</span>
+                <span className="block font-semibold">Parent Eshana</span>
                 <span className="text-[11px] opacity-75">Manage 2 Children</span>
               </button>
 
               <button
                 type="button"
-                onClick={() => selectDemoPersona('student', '9810011998')}
+                onClick={() => selectDemoPersona('student', '9000000005')}
                 className={`p-2 rounded-lg text-left border transition-all ${
                   selectedRole === 'student'
                     ? 'border-amber-500 bg-amber-500/10 text-white font-medium'
                     : 'border-slate-800 bg-slate-950/60 text-slate-400 hover:text-slate-200'
                 }`}
               >
-                <span className="block font-semibold">Student Kabir</span>
+                <span className="block font-semibold">Student Samar</span>
                 <span className="text-[11px] opacity-75">Poomsae & Sparring Goals</span>
               </button>
             </div>

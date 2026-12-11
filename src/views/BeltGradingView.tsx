@@ -277,7 +277,7 @@ export const BeltGradingView: React.FC<BeltGradingViewProps> = ({
                                 Grading Rubric for {student.name} &rarr; Promoted to {targetBelt}
                               </h4>
                               <span className="text-[11px] text-slate-400 font-mono">
-                                Examiner: Master Nikhil Tyagi, 5th Dan
+                                Examiner: Master Shlok Tandon, 5th Dan
                               </span>
                             </div>
 
